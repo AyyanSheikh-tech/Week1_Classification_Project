@@ -1,0 +1,201 @@
+order_id,order_date,product,quantity,unit_price_pkr,city
+ORD-001,2026-11-08,USB Cable,1,450,Multan
+ORD-002,2026-11-14,Headphones,1,3100,Multan
+ORD-003,2026-09-07,Mouse,2,1500,Multan
+ORD-004,2026-10-28,Mouse,1,1350,
+ORD-005,2026-11-25,Mouse,1,1300,Multan
+ORD-006,2026-10-09,Mouse,3,1450,Multan
+ORD-007,2026-10-18,Power Bank,1,4600,Multan
+ORD-008,2026-11-03,Mouse,1,1350,Multan
+ORD-009,2026-11-28,Power Bank,1,4500,Islamabad
+ORD-010,2026-10-12,Headphones,1,3200,Multan
+ORD-011,2026-11-21,Keyboard,1,2450,Multan
+ORD-012,2026-09-21,Mouse,2,1350,Faisalabad
+ORD-013,2026-11-08,Headphones,3,3200,
+ORD-014,2026-10-19,USB Cable,3,550,Islamabad
+ORD-015,2026-09-21,Mouse,2,1400,Islamabad
+ORD-016,2026-09-24,Keyboard,2,2600,Lahore
+ORD-017,2026-10-17,USB Cable,2,450,Faisalabad
+ORD-018,2026-11-22,USB Cable,1,450,Multan
+ORD-019,2026-10-09,Keyboard,5,2400,Lahore
+ORD-020,2026-11-25,USB Cable,1,550,Islamabad
+ORD-021,2026-09-24,Mouse,3,1400,Lahore
+ORD-022,2026-11-04,Headphones,3,3200,Lahore
+ORD-023,2026-11-12,,3,1500,Multan
+ORD-024,2026-11-20,Power Bank,1,4400,Islamabad
+ORD-025,2026-09-26,Mouse,1,1300,Faisalabad
+ORD-026,2026-09-24,Keyboard,2,2400,Multan
+ORD-027,2026-11-22,Mouse,2,1500,Multan
+ORD-028,2026-09-07,Mouse,4,1350,Lahore
+ORD-029,2026-11-12,Mouse,1,1500,Karachi
+ORD-030,2026-10-01,USB Cable,2,500,Multan
+ORD-031,2026-10-02,USB Cable,,450,Karachi
+ORD-032,2026-11-22,USB Cable,2,650,Multan
+ORD-033,2026-09-16,Power Bank,1,4550,Lahore
+ORD-034,2026-11-14,USB Cable,1,600,Multan
+ORD-035,2026-10-21,Keyboard,1,2550,Karachi
+ORD-036,2026-11-07,Headphones,1,3250,Multan
+ORD-037,2026-09-28,USB Cable,4,600,Lahore
+ORD-038,2026-11-21,Headphones,5,3100,Multan
+ORD-039,2026-11-06,Power Bank,1,4550,Islamabad
+ORD-040,2026-09-13,Mouse,1,1450,Multan
+ORD-041,2026-10-14,Headphones,2,3300,Lahore
+ORD-042,2026-11-07,Mouse,4,1500,Multan
+ORD-043,2026-11-02,USB Cable,2,650,Multan
+ORD-044,2026-11-17,Mouse,1,1350,Multan
+ORD-045,2026-09-13,USB Cable,1,,Islamabad
+ORD-046,2026-09-14,Keyboard,2,2600,Lahore
+ORD-047,2026-10-23,Power Bank,1,4500,Multan
+ORD-048,2026-10-11,Keyboard,4,2400,Multan
+ORD-049,2026-09-04,Keyboard,1,2450,Lahore
+ORD-050,2026-10-03,USB Cable,3,550,Multan
+ORD-051,2026-10-10,Mouse,2,1500,Lahore
+ORD-052,2026-09-22,Headphones,1,3150,Multan
+ORD-053,2026-10-05,Headphones,1,3300,Karachi
+ORD-054,2026-09-28,Mouse,1,1450,Karachi
+ORD-055,2026-10-21,Power Bank,1,4500,Multan
+ORD-056,,Mouse,1,1450,Multan
+ORD-057,2026-10-03,Mouse,4,1350,Multan
+ORD-058,2026-10-05,Headphones,1,3100,Lahore
+ORD-059,2026-10-28,Headphones,1,3200,Karachi
+ORD-060,2026-09-25,USB Cable,2,600,Multan
+ORD-061,2026-11-08,Keyboard,3,2450,Islamabad
+ORD-062,2026-11-11,USB Cable,3,600,Karachi
+ORD-063,2026-11-09,Headphones,1,3100,Karachi
+ORD-064,2026-10-07,USB Cable,3,600,Lahore
+ORD-065,2026-10-08,Headphones,1,3150,Islamabad
+ORD-066,2026-10-25,USB Cable,1,650,multan
+ORD-067,2026-10-01,Power Bank,1,4500,Multan 
+ORD-068,2026-09-04,Power Bank,2,4500,Lahor
+ORD-069,2026-11-17,usb cable,1,1500,Lahore
+ORD-070,2026-09-17,USB Cable,-2,650,Lahore
+ORD-071,2026-11-07,Power Bank,0,4400,Karachi
+ORD-072,2026-11-22,Power Bank,80,4500,Lahore
+ORD-073,2026-10-23,Keyboard,1,0,Multan
+ORD-074,2026-09-24,Keyboard,4,95000,Multan
+ORD-075,2026-11-31,Mouse,1,1450,Islamabad
+ORD-076,2026-11-15,Keyboard,1,2450,Multan
+ORD-077,2026-10-24,Headphones,1,3100,Faisalabad
+ORD-078,2026-10-03,Keyboard,3,2450,Lahore
+ORD-079,2026-11-01,USB Cable,1,600,Multan
+ORD-080,2026-11-21,Headphones,2,3250,Lahore
+ORD-081,2026-10-01,USB Cable,3,450,Karachi
+ORD-082,2026-11-23,USB Cable,2,450,Karachi
+ORD-083,2026-10-05,Power Bank,3,4600,Multan
+ORD-084,2026-11-15,Keyboard,2,2600,Faisalabad
+ORD-085,2026-10-06,Power Bank,2,4550,Lahore
+ORD-086,2026-10-09,Headphones,3,3300,Islamabad
+ORD-087,2026-10-23,USB Cable,1,550,Lahore
+ORD-088,2026-10-05,Headphones,1,3150,Multan
+ORD-089,2026-11-18,USB Cable,2,450,Lahore
+ORD-090,2026-09-19,Mouse,4,1300,Islamabad
+ORD-091,2026-11-01,Headphones,4,3200,Multan
+ORD-092,2026-11-14,Headphones,2,3300,Faisalabad
+ORD-093,2026-11-09,Headphones,1,3100,Lahore
+ORD-094,2026-10-24,Keyboard,1,2550,Karachi
+ORD-095,2026-11-13,Power Bank,2,4400,Lahore
+ORD-096,2026-09-06,Mouse,1,1450,Islamabad
+ORD-097,2026-10-13,Mouse,1,1450,Multan
+ORD-098,2026-10-18,USB Cable,1,550,Multan
+ORD-099,2026-09-02,USB Cable,3,500,Faisalabad
+ORD-100,2026-09-05,USB Cable,2,450,Multan
+ORD-101,2026-10-25,USB Cable,1,650,Karachi
+ORD-102,2026-11-27,Keyboard,1,2500,Multan
+ORD-103,2026-09-22,USB Cable,4,600,Multan
+ORD-104,2026-10-23,Keyboard,3,2450,Multan
+ORD-105,2026-09-20,Headphones,3,3300,Islamabad
+ORD-106,2026-11-12,Mouse,1,1400,Lahore
+ORD-107,2026-09-14,Mouse,4,1450,Lahore
+ORD-108,2026-11-21,Mouse,1,1500,Karachi
+ORD-109,2026-11-19,Mouse,1,1350,Islamabad
+ORD-110,2026-11-08,USB Cable,3,650,Islamabad
+ORD-111,2026-11-28,Mouse,1,1450,Multan
+ORD-112,2026-09-20,Headphones,2,3200,Multan
+ORD-113,2026-10-08,Mouse,2,1450,Multan
+ORD-114,2026-10-23,USB Cable,2,450,Lahore
+ORD-115,2026-09-10,USB Cable,2,550,Karachi
+ORD-116,2026-10-24,Mouse,2,1400,Lahore
+ORD-117,2026-11-04,USB Cable,2,550,Multan
+ORD-118,2026-09-06,Mouse,1,1450,Karachi
+ORD-119,2026-10-20,Keyboard,1,2400,Karachi
+ORD-120,2026-11-10,USB Cable,1,650,Multan
+ORD-121,2026-09-10,USB Cable,2,500,Multan
+ORD-122,2026-11-01,Headphones,2,3250,Multan
+ORD-123,2026-10-09,Mouse,4,1450,Faisalabad
+ORD-124,2026-09-19,USB Cable,2,450,Lahore
+ORD-125,2026-09-03,Headphones,5,3100,Faisalabad
+ORD-126,2026-10-20,Mouse,1,1500,Lahore
+ORD-127,2026-10-19,Power Bank,5,4500,Multan
+ORD-128,2026-10-04,USB Cable,4,500,Faisalabad
+ORD-129,2026-11-08,USB Cable,1,450,Multan
+ORD-130,2026-09-16,Mouse,1,1350,Karachi
+ORD-131,2026-10-03,USB Cable,2,550,Islamabad
+ORD-132,2026-11-07,Keyboard,1,2600,Karachi
+ORD-133,2026-09-05,USB Cable,1,500,Multan
+ORD-134,2026-11-10,Keyboard,1,2550,Islamabad
+ORD-135,2026-11-17,Keyboard,2,2550,Faisalabad
+ORD-136,2026-09-11,USB Cable,2,450,Lahore
+ORD-137,2026-09-19,Power Bank,2,4400,Islamabad
+ORD-138,2026-11-02,Keyboard,3,2450,Multan
+ORD-139,2026-10-06,Keyboard,5,2550,Islamabad
+ORD-140,2026-11-12,Mouse,1,1400,Multan
+ORD-141,2026-11-23,Headphones,2,3250,Multan
+ORD-142,2026-11-11,Keyboard,1,2400,Lahore
+ORD-143,2026-11-01,Mouse,2,1500,Lahore
+ORD-144,2026-10-20,USB Cable,3,600,Lahore
+ORD-145,2026-11-10,USB Cable,1,600,Lahore
+ORD-146,2026-09-08,Power Bank,2,4500,Lahore
+ORD-147,2026-10-27,Keyboard,4,2550,Multan
+ORD-148,2026-11-23,Keyboard,1,2500,Multan
+ORD-149,2026-10-15,Mouse,2,1450,Lahore
+ORD-150,2026-09-05,Keyboard,3,2500,Karachi
+ORD-151,2026-11-26,Headphones,2,3100,Multan
+ORD-152,2026-10-22,USB Cable,2,500,Lahore
+ORD-153,2026-10-25,Mouse,2,1450,Multan
+ORD-154,2026-11-08,Headphones,2,3150,Faisalabad
+ORD-155,2026-11-16,Mouse,2,1450,Multan
+ORD-156,2026-10-05,Keyboard,2,2400,Islamabad
+ORD-157,2026-09-04,Power Bank,3,4550,Multan
+ORD-158,2026-09-05,Power Bank,1,4450,Multan
+ORD-159,2026-09-20,Headphones,2,3100,Multan
+ORD-160,2026-11-13,Headphones,4,3250,Islamabad
+ORD-161,2026-11-21,USB Cable,2,550,Multan
+ORD-162,2026-11-04,Keyboard,3,2400,Lahore
+ORD-163,2026-10-02,Keyboard,1,2400,Islamabad
+ORD-164,2026-10-17,Mouse,1,1350,Multan
+ORD-165,2026-09-20,USB Cable,2,600,Islamabad
+ORD-166,2026-11-09,USB Cable,2,450,Lahore
+ORD-167,2026-11-18,Mouse,1,1450,Multan
+ORD-168,2026-11-14,Power Bank,2,4550,Multan
+ORD-169,2026-11-16,USB Cable,1,600,Multan
+ORD-170,2026-10-10,Keyboard,1,2550,Faisalabad
+ORD-171,2026-10-24,Keyboard,5,2600,Karachi
+ORD-172,2026-11-25,Headphones,3,3300,Islamabad
+ORD-173,2026-11-09,USB Cable,2,500,Multan
+ORD-174,2026-11-10,Power Bank,3,4400,Lahore
+ORD-175,2026-10-10,Keyboard,1,2550,Multan
+ORD-176,2026-09-12,USB Cable,2,550,Lahore
+ORD-177,2026-11-16,USB Cable,4,550,Islamabad
+ORD-178,2026-11-03,Mouse,1,1350,Multan
+ORD-179,2026-11-28,Keyboard,3,2500,Faisalabad
+ORD-180,2026-09-04,Mouse,2,1400,Multan
+ORD-181,2026-10-04,Headphones,2,3250,Faisalabad
+ORD-182,2026-09-20,Headphones,1,3100,Lahore
+ORD-183,2026-11-21,Mouse,1,1350,Karachi
+ORD-184,2026-09-04,USB Cable,1,650,Faisalabad
+ORD-185,2026-09-24,Mouse,2,1500,Karachi
+ORD-186,2026-10-14,Keyboard,2,2550,Multan
+ORD-187,2026-11-23,Power Bank,1,4550,Multan
+ORD-188,2026-10-22,USB Cable,1,550,Multan
+ORD-189,2026-09-28,USB Cable,3,450,Faisalabad
+ORD-190,2026-11-01,Keyboard,1,2500,Lahore
+ORD-191,2026-09-03,USB Cable,3,650,Lahore
+ORD-192,2026-09-11,USB Cable,3,650,Islamabad
+ORD-193,2026-09-05,Headphones,2,3150,Multan
+ORD-194,2026-09-12,Headphones,3,3150,Multan
+ORD-195,2026-10-05,USB Cable,2,650,Multan
+ORD-196,2026-09-12,USB Cable,2,450,Lahore
+ORD-197,2026-10-24,USB Cable,3,650,Lahore
+ORD-006,2026-10-09,Mouse,3,1450,Multan
+ORD-016,2026-09-24,Keyboard,2,2600,Lahore
+ORD-026,2026-09-24,Keyboard,2,2400,Multan

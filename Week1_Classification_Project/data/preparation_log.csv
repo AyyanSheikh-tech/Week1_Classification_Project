@@ -1,0 +1,21 @@
+step,rows_before,rows_after,rows_affected,reason
+Remove duplicate rows,200,197,3,Prevent repeated orders from being counted twice
+Standardize product names,197,197,59,Remove extra spaces and inconsistent capitalization
+Standardize city names,197,197,3,"Correct known spelling, capitalization and whitespace inconsistencies"
+Fill missing product,197,197,1,Use Unknown instead of inventing a category
+Fill missing city,197,197,2,Use Unknown instead of inventing a category
+Handle missing and invalid dates,197,197,2,Mark unavailable dates as Unknown without inventing dates
+Remove missing numeric values,197,195,2,Quantity and price are essential for this prediction task
+Remove invalid quantities,195,193,2,Order quantity must be a positive whole number
+Exclude non-positive prices,193,192,1,Analysis is restricted to paid orders with positive prices
+Review potential outliers,192,192,0,Retained positive extreme values because there is no evidence that they are incorrect
+Final duplicate check,192,192,0,Remove any duplicates remaining after standardization
+Create large_order target,192,192,192,Fixed threshold: quantity >= 3
+Create is_weekend,192,192,192,Saturday or Sunday; missing dates become Unknown
+Create week_of_month,192,192,192,Fixed 7-day groups within each month; unknown dates preserved
+Create is_month_end,192,192,192,Last three calendar days; descriptive analysis only
+Create total_sales,192,192,192,"Quantity times unit price; descriptive analysis only, excluded from X to prevent leakage"
+Select model inputs,192,192,192,"Keep five pre-purchase input fields; exclude target, identifiers, raw date and analytics-only fields"
+Stratified train/test split,192,192,192,80/20 split with random seed 42 and preserved target proportions
+Encoding and numeric scaling,192,192,192,One-hot encoding for unordered categories and robust price scaling fitted only on training data
+Descriptive sales analysis,192,192,190,Analyze 190 dated records; 2 unknown dates excluded from summaries only; no model inputs derived from outcomes
